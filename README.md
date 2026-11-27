@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Keepsake by LNC - Personal Brand Website
 
 A professional personal brand/digital profile website for **Keepsake by LNC** - Your Souvenir Station for Every Celebration!
@@ -125,3 +126,6 @@ The main colors used:
 ## License
 
 © 2024 Keepsake by LNC. All rights reserved.
+=======
+# KeepSake
+>>>>>>> 5cc207eee8af2b55bb3f1221571a3c3fcd6d0468
